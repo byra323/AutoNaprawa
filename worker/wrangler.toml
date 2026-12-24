@@ -1,0 +1,9 @@
+name = "warsztat-reminders"
+main = "worker.js"
+compatibility_date = "2026-12-24"
+[triggers]
+crons = ["* * * * *"]
+[[d1_databases]]
+binding = "DB"
+database_name = "warsztat-reminders"
+database_id = "UZUPELNIJ_ID_BAZY"
