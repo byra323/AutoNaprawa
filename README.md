@@ -1,2 +1,5 @@
 # AutoNaprawa
-Pwa dla domowego warsztatu 
+
+Aplikacja PWA do prowadzenia dokumentacji jednoosobowego warsztatu samochodowego.
+
+Projekt prototypowy. Uruchomienie lokalne: `npx serve .`.
