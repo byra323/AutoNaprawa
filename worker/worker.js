@@ -1,0 +1,2 @@
+// Szkielet backendu Cloudflare Workers. Nie wysyła jeszcze Web Push.
+export default {async fetch(request,env){const u=new URL(request.url);if(request.method==="GET"&&u.pathname==="/health")return Response.json({ok:true,service:"warsztat-reminders"});return new Response("Not found",{status:404})},async scheduled(controller,env,ctx){/* Wymaga implementacji VAPID, rejestracji subskrypcji i RFC 8291. */}};
